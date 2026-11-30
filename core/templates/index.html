@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoApp</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}"/>
+</head>
+<body>
+    <div class="navbar">
+          <h2 class="navbar-brand">Todo App</h2>
+    </div>
+    <div class="task-form">
+<input type="text" name="task_title" class="form-control" id="task_title"/>
+<button class="btn btn-primary" onclick="add_task()">Add Task</button>
+    </form>
+    </div>
+    <div class="container">
+        {% if tasks %}
+        {% if pending > 0 %}
+        <h2>Pending Tasks</h2>
+        {% endif %}
+        {% for task in tasks %}
+        {% if task.is_completed == False %}
+        <div class="card">
+            <p>{{ task.task_title }}</p>
+            <a href="{% url 'complete_task' task.id %}" class="btn">Complete</a>
+        </div>
+        {% endif %}
+        {% endfor %}
+        <h2>Completed Tasks</h2>
+        {% for task in tasks %}
+        {% if task.is_completed == True %}
+        <div class="card">
+            <p>{{task.task_title}}</p>
+
+        </div>
+        {% endif %}
+        {% endfor %}
+        {% endif %}
+    </div>
+    <script>
+        function add_task()
+        {
+            task_title=document.getElementById('task_title').value;
+            window.location.href=`/add_task/${task_title}`;
+                }
+    </script>
+</body>
+</html>

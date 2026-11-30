@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: rgb(41, 41, 113);
+}
+
+.navbar {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    margin-bottom: 40px;
+}
+
+.navbar-brand {
+    color: rgb(41, 41, 113);
+}
+
+.container {
+    width: 60%;
+    margin: 0 auto 24px auto;
+}
+
+.task-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width:60%;
+    margin:0 auto 24px auto;
+}
+
+.form-control {
+    flex: 1;
+    background-color: white;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    border-radius: 5px;
+}
+
+.form-control:focus-visible {
+    outline: 2px solid aliceblue;
+    border-color: transparent;
+}
+
+.btn {
+    padding: 10px 16px;
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 15px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: rgba(240, 248, 255, 0.12);
+}
+
+.tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tasks-list h2 {
+    color: aliceblue;
+    margin-bottom: 4px;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2{
+    margin-top:20px;
+    margin-bottom:20px;
+    color:aliceblue;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    margin-bottom:20px;
+}
+
+.card .btn {
+    padding: 6px 12px;
+    background-color: #16a34a;
+    border-color: #16a34a;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.card .btn:hover {
+    background-color: #15803d;
+    border-color: #15803d;
+}
